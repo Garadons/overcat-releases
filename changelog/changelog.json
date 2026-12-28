@@ -2,6 +2,7 @@
   {"version": "0.63.0", "date": "2026-12-27", "title": "What's new, at a glance", "lines": [
     {"kind": "new", "text": "See what Overcat changed, right in the app", "more": "Open it at the bottom of Settings, or press the plate the cat brings. Click a line with an arrow to read more. Some of them also show how it works."},
     {"kind": "improved", "text": "One window for updates: what's new, the download and the update", "more": "You can close it while a new version is downloaded. The download goes on, and the menu on the left shows how far it is."},
+    {"kind": "improved", "text": "Our email is on the Feedback screen, a click copies it"},
     {"kind": "improved", "text": "The cat smiles when it's glad"}]},
   {"version": "0.62.1", "date": "2026-12-27", "title": "Small things, done well", "lines": [
     {"kind": "improved", "text": "Icons come to life when you use them", "more": "They move once when you choose something or point at a button. With animations off in Windows they stay still.", "show": "icons.json", "high": 84},
