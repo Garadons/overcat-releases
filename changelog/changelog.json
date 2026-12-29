@@ -1,4 +1,11 @@
 [
+  {"version": "0.63.2", "date": "2026-12-29", "title": "A closer look", "cat": "peers", "lines": [
+    {"kind": "improved", "text": "What is sent is easier to read, and shows how many sensors have answered", "more": "Open it in Settings, General. Pick a group on the left. The ring next to it fills up as its sensors answer.", "show": "sensors.png", "high": 250},
+    {"kind": "improved", "text": "Arrow keys go through the list of licenses"},
+    {"kind": "improved", "text": "Escape clears the search in the editor first"},
+    {"kind": "fixed", "text": "Feedback could open with another window still over it"},
+    {"kind": "fixed", "text": "On the last step of the greeting, the sheet moves with the HUD when the cat knocks on it"}
+  ]},
   {"version": "0.63.1", "date": "2026-12-29", "title": "Smoother edges", "cat": "nods", "lines": [
     {"kind": "improved", "text": "Checkboxes draw their check when you tick them", "more": "Untick one, and it goes back the same way. With animations off in Windows they change at once."},
     {"kind": "improved", "text": "What's new shows that it's still checking when the internet is slow", "more": "A ring turns around the icon of the window, and the list says what it's looking for."},
