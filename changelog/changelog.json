@@ -1,4 +1,11 @@
 [
+  {"version": "0.67.0", "date": "2026-12-29", "title": "At home in every app", "cat": "nods", "lines": [
+    {"kind": "improved", "text": "FPS turns amber or red only when something is wrong", "more": "That is, when your PC can't keep up or a smooth app gets stuck. A film with 24 frames a second keeps its usual color. Amber also starts later now: below 45 FPS instead of 59."},
+    {"kind": "improved", "text": "The note about an unused graphics card is easier to read", "more": "It says which card isn't in use and which app runs on integrated graphics, and looks like the note for showing and hiding the HUD.", "show": "plate.png", "high": 150},
+    {"kind": "improved", "text": "Notes at the top of the screen stay below the taskbar, if yours is up there"},
+    {"kind": "improved", "text": "Play time is now called Running time", "more": "It works for every app, not only games. The group Game in Customize HUD is called App for the same reason."},
+    {"kind": "fixed", "text": "Over its own window, the HUD shows the running time of Overcat", "more": "Until now, it could be the one of the app behind it. The same goes for its name, processor and memory use."}
+  ]},
   {"version": "0.66.0", "date": "2026-12-29", "title": "Laptops with two cards", "cat": "knocks", "lines": [
     {"kind": "new", "text": "Tells you when your graphics card isn't being used", "more": "On laptops with two graphics cards an app sometimes runs on the integrated one. If that one can't keep up, a note says so, once a day for each app.", "show": "plate.png", "high": 150},
     {"kind": "new", "text": "The HUD says iGPU instead of GPU while it shows integrated graphics", "more": "When your app moves to the other card, the numbers roll over. The GPU group in Customize HUD says which card is shown now."},
