@@ -1,4 +1,13 @@
 [
+  {"version": "0.67.1", "date": "2026-12-30", "title": "Little things", "cat": "dances", "lines": [
+    {"kind": "new", "text": "A dot on Feedback reminds you of a letter you haven't sent"},
+    {"kind": "improved", "text": "Your own presets stand apart from those that come with Overcat", "more": "In Customize HUD, under Presets. A lock marks the ones of Overcat: they can't be deleted."},
+    {"kind": "improved", "text": "Undo and Redo light up when you press Ctrl+Z or Ctrl+Y", "more": "So you can see in Customize HUD that something was taken back or done again."},
+    {"kind": "improved", "text": "Esc clears a text box before it closes anything", "more": "In a label or a color, it brings back what was there."},
+    {"kind": "improved", "text": "Apps and statistics are added with the same blue button"},
+    {"kind": "improved", "text": "No note about an update you've already read about here"},
+    {"kind": "fixed", "text": "Ctrl+C, V, X, A, Z and Y work in text boxes on every keyboard layout", "more": "Until now, they didn't on layouts without Latin letters."}
+  ]},
   {"version": "0.67.0", "date": "2026-12-29", "title": "At home in every app", "cat": "nods", "lines": [
     {"kind": "improved", "text": "FPS turns amber or red only when something is wrong", "more": "That is, when your PC can't keep up or a smooth app gets stuck. A film with 24 frames a second keeps its usual color. Amber also starts later now: below 45 FPS instead of 59."},
     {"kind": "improved", "text": "The note about an unused graphics card is easier to read", "more": "It says which card isn't in use and which app runs on integrated graphics, and looks like the note for showing and hiding the HUD.", "show": "plate.png", "high": 150},
