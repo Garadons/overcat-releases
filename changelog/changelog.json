@@ -1,4 +1,9 @@
 [
+  {"version": "0.65.0", "date": "2026-12-29", "title": "More of your PC", "cat": "reads", "lines": [
+    {"kind": "new", "text": "Fans and temperature of many ASRock, ASUS and MSI motherboards", "more": "How fast the CPU fan and up to six system fans turn, and how warm the motherboard is. For desktop PCs. Update the service in Settings, then add them in Customize HUD."},
+    {"kind": "new", "text": "CPU voltage on desktop Ryzen processors, from the 1000 to the 5000 series", "more": "The ones without built-in graphics, like Ryzen 5 3600 or Ryzen 7 5800X."},
+    {"kind": "improved", "text": "Disk temperature also works with SATA SSDs and hard drives", "more": "Until now it was mostly there for NVMe disks. It's about the disk Windows is on."}
+  ]},
   {"version": "0.64.0", "date": "2026-12-29", "title": "Right where you need it", "cat": "amazed", "lines": [
     {"kind": "new", "text": "Statistics that need something set up say so in the list, and a click opens it right there", "more": "Click one in Customize HUD, turn it on, and it's in your HUD. You don't have to look for it in Settings."},
     {"kind": "improved", "text": "The cat also keeps you company while you turn on or repair extra statistics"},
