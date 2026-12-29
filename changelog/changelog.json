@@ -1,5 +1,16 @@
 [
-  {"version": "0.63.0", "date": "2026-12-28", "title": "What's new, at a glance", "lines": [
+  {"version": "0.63.1", "date": "2026-12-29", "title": "Smoother edges", "cat": "nods", "lines": [
+    {"kind": "improved", "text": "Checkboxes draw their check when you tick them", "more": "Untick one, and it goes back the same way. With animations off in Windows they change at once."},
+    {"kind": "improved", "text": "What's new shows that it's still checking when the internet is slow", "more": "A ring turns around the icon of the window, and the list says what it's looking for."},
+    {"kind": "improved", "text": "The sleeping taskbar in the greeting is easier to see in the light theme"},
+    {"kind": "fixed", "text": "Without the internet, What's new wrote about newer versions below the oldest one"},
+    {"kind": "fixed", "text": "The heading of What's new changed right after it opened"},
+    {"kind": "fixed", "text": "The feedback screen jumped up a little before it closed"},
+    {"kind": "fixed", "text": "The pictures of extra statistics flashed past their edge"},
+    {"kind": "fixed", "text": "Some texts moved a moment later than the rest while a page opened"},
+    {"kind": "fixed", "text": "Some graphics cards didn't tell how fast their fan turns"}
+  ]},
+  {"version": "0.63.0", "date": "2026-12-28", "title": "What's new, at a glance", "cat": "dances", "lines": [
     {"kind": "new", "text": "See what Overcat changed, right in the app", "more": "Open it at the bottom of Settings, or press the plate the cat brings. Click a line with an arrow to read more. Some of them also show how it works."},
     {"kind": "improved", "text": "One window for updates: what's new, the download and the update", "more": "You can close it while a new version is downloaded. The download goes on, and the menu on the left shows how far it is."},
     {"kind": "improved", "text": "Icons come to life when you use them", "more": "They move once when you choose something or point at a button. With animations off in Windows they stay still.", "show": "icons.json", "high": 84},
@@ -10,26 +21,26 @@
     {"kind": "improved", "text": "The sleeping HUD in the greeting is easier to read in the light theme"},
     {"kind": "improved", "text": "\"Clock limited by\" also tells when it's the voltage"},
     {"kind": "fixed", "text": "The processor clock was a little off on some laptops"}]},
-  {"version": "0.62.0", "date": "2026-12-27", "title": "Write to us", "lines": [
+  {"version": "0.62.0", "date": "2026-12-27", "title": "Write to us", "cat": "knocks", "lines": [
     {"kind": "new", "text": "Feedback: write to us right from the app", "more": "Press Feedback at the top of the window, pick a topic and write. Leave your email if you want an answer. What you wrote stays there until you send it.", "show": "feedback.png", "high": 248},
     {"kind": "new", "text": "Dividers in the HUD can be thicker", "more": "Click a divider in Customize HUD and move Thickness, from a hairline to a bar. The color can be changed there, too.", "show": "divider.json", "high": 212},
     {"kind": "improved", "text": "Your presets have a file of their own", "more": "It is called presets.json. Copy it to another PC, start Overcat again, and your HUDs are there. Your other settings stay as they are."},
     {"kind": "fixed", "text": "The refresh rate was missing while no app was open"}]},
-  {"version": "0.60.1", "date": "2026-12-26", "title": "Help us fix sensors", "lines": [
+  {"version": "0.60.1", "date": "2026-12-26", "title": "Help us fix sensors", "cat": "warms", "lines": [
     {"kind": "new", "text": "You can share which sensors work on your PC, so we can fix the ones that don't. It's off until you say yes: Settings, General"}]},
-  {"version": "0.60.0", "date": "2026-12-26", "title": "Sunset and moonrise", "lines": [
+  {"version": "0.60.0", "date": "2026-12-26", "title": "Sunset and moonrise", "cat": "sunset", "lines": [
     {"kind": "new", "text": "The sun sets and the moon rises when you change the theme in the greeting", "more": "Press the round button at the top of the greeting. The sun goes behind the mountain, the moon comes out of the clouds, and the stars appear.", "show": "sunset.json", "high": 250},
     {"kind": "improved", "text": "Safer: the background services have fewer rights in Windows"},
     {"kind": "fixed", "text": "The game in the greeting slowed down while you moved the window"}]},
-  {"version": "0.59.6", "date": "2026-12-26", "title": "Clearer updates", "lines": [
+  {"version": "0.59.6", "date": "2026-12-26", "title": "Clearer updates", "cat": "reads", "lines": [
     {"kind": "improved", "text": "The update window shows both versions at a glance"},
     {"kind": "improved", "text": "If an update can't be installed, Overcat says why"},
     {"kind": "improved", "text": "Rows you move together in Customize HUD stay rows"},
     {"kind": "fixed", "text": "Overcat sometimes didn't open again right after you quit it"}]},
-  {"version": "0.59.1", "date": "2026-12-25", "title": "Updates at your pace", "lines": [
+  {"version": "0.59.1", "date": "2026-12-25", "title": "Updates at your pace", "cat": "lies", "lines": [
     {"kind": "new", "text": "Download now, install when it suits you"},
     {"kind": "improved", "text": "The download waits for you, even after a restart"}]},
-  {"version": "0.58.0", "date": "2026-12-25", "title": "Hello!", "lines": [
+  {"version": "0.58.0", "date": "2026-12-25", "title": "Hello!", "cat": "waves", "lines": [
     {"kind": "new", "text": "See your FPS, temperatures and load over any game"},
     {"kind": "new", "text": "Arrange the HUD the way you like"},
     {"kind": "new", "text": "A cat helps you set it up"}]}
