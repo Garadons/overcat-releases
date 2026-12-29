@@ -1,4 +1,13 @@
 [
+  {"version": "0.66.0", "date": "2026-12-29", "title": "Laptops with two cards", "cat": "knocks", "lines": [
+    {"kind": "new", "text": "Tells you when your graphics card isn't being used", "more": "On laptops with two graphics cards an app sometimes runs on the integrated one. If that one can't keep up, a note says so, once a day for each app.", "show": "plate.png", "high": 150},
+    {"kind": "new", "text": "The HUD says iGPU instead of GPU while it shows integrated graphics", "more": "When your app moves to the other card, the numbers roll over. The GPU group in Customize HUD says which card is shown now."},
+    {"kind": "new", "text": "Clock and voltage of integrated Intel graphics", "more": "For Intel processors from the 12th generation on."},
+    {"kind": "new", "text": "The third fan of ASUS laptops that have one", "more": "Update the service in Settings, then add System fan 1 in Customize HUD."},
+    {"kind": "improved", "text": "A game in the background keeps its card in the HUD", "more": "For example while you look something up in a browser that runs on the integrated graphics."},
+    {"kind": "fixed", "text": "Graphs no longer mix two graphics cards"},
+    {"kind": "fixed", "text": "A new version is found as soon as it's out"}
+  ]},
   {"version": "0.65.0", "date": "2026-12-29", "title": "More of your PC", "cat": "reads", "lines": [
     {"kind": "new", "text": "Fans and temperature of many ASRock, ASUS and MSI motherboards", "more": "How fast the CPU fan and up to six system fans turn, and how warm the motherboard is. For desktop PCs. Update the service in Settings, then add them in Customize HUD."},
     {"kind": "new", "text": "CPU voltage on desktop Ryzen processors, from the 1000 to the 5000 series", "more": "The ones without built-in graphics, like Ryzen 5 3600 or Ryzen 7 5800X."},
