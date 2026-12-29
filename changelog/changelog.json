@@ -1,4 +1,12 @@
 [
+  {"version": "0.64.0", "date": "2026-12-29", "title": "Right where you need it", "cat": "amazed", "lines": [
+    {"kind": "new", "text": "Statistics that need something set up say so in the list, and a click opens it right there", "more": "Click one in Customize HUD, turn it on, and it's in your HUD. You don't have to look for it in Settings."},
+    {"kind": "improved", "text": "The cat also keeps you company while you turn on or repair extra statistics"},
+    {"kind": "improved", "text": "Licenses, What's new and What is sent now look alike, and work by the keyboard too", "more": "The arrows, Home and End go through the list. Page Down and Space scroll the text, Esc closes the window."},
+    {"kind": "improved", "text": "Icons in empty lists come to life when they appear"},
+    {"kind": "improved", "text": "Adding and removing an app or a statistic feels quicker"},
+    {"kind": "fixed", "text": "Back in an unfinished letter, the cursor is at the end of the text"}
+  ]},
   {"version": "0.63.2", "date": "2026-12-29", "title": "A closer look", "cat": "peers", "lines": [
     {"kind": "improved", "text": "What is sent is easier to read, and shows how many sensors have answered", "more": "Open it in Settings, General. Pick a group on the left. The ring next to it fills up as its sensors answer.", "show": "sensors.png", "high": 250},
     {"kind": "improved", "text": "Arrow keys go through the list of licenses"},
