@@ -1,4 +1,11 @@
 [
+  {"version": "0.68.0", "date": "2026-12-30", "title": "A proper goodbye", "cat": "waves", "lines": [
+    {"kind": "new", "text": "Uninstalling has a screen of its own", "more": "It shows what goes and what stays. The cat would rather you stayed."},
+    {"kind": "improved", "text": "The window that installs and updates Overcat has a new look"},
+    {"kind": "improved", "text": "In Customize HUD, only Save keeps your changes", "more": "If you quit Overcat or your PC turns off before that, the HUD stays as it was."},
+    {"kind": "fixed", "text": "A statistic you've saved appears even if its service takes long to set up"},
+    {"kind": "fixed", "text": "The bird in Feedback no longer comes and goes by itself"}
+  ]},
   {"version": "0.67.1", "date": "2026-12-30", "title": "Little things", "cat": "dances", "lines": [
     {"kind": "new", "text": "A dot on Feedback reminds you of a letter you haven't sent"},
     {"kind": "improved", "text": "Your own presets stand apart from those that come with Overcat", "more": "In Customize HUD, under Presets. A lock marks the ones of Overcat: they can't be deleted."},
